@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="shortcut icon" href="/amcharts_weather_icons_1.0.0/static/weather_sunset.svg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="shape1 shape"></div>
+    <div class="shape2 shape"></div>
+    <div class="back">
+        <div class="card">
+            <div class="search">
+                <input type="text" placeholder="Search for a city">
+                <button id="btn" type="button"><img src="search.svg" alt="search"></button>
+            </div>
+
+            
+            <div class="weatherstatus">
+                <div class="w1">
+                    <img src="/amcharts_weather_icons_1.0.0/animated/day.svg" alt="day">
+                    <h1 id="temp">27°C</h1>
+                    <h1 id="city">Delhi</h1>
+                </div>
+                <div class="w2">
+                    <div class="humidity">
+                        <img src="humidity.svg" alt="Humidity" width="40">
+                        <h2 id="dh">20%</h2>
+                        <h2 id="th">humidity</h2>
+                    </div>
+                    <div class="Wind">
+                        <img src="wind.svg" alt="Wind" width="40">
+                        <h2 id="dw">20km/h</h2>
+                        <h2 id="tw">Wind</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
